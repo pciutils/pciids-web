@@ -1,8 +1,8 @@
 Browsing ID list
 <p>
-You can browse the list of ID's, including the history of the entries.
+You can browse the list of IDs, including the history of the entries.
 <p>
-The ID's are organized in the form of a tree. The top level lists vendors,
+The IDs are organized in the form of a tree. The top level lists vendors,
 the next level enumerates their devices and the bottommost level shows the
 subsystems. Other lists, like the list of classes, are organized in a similar
 way.
